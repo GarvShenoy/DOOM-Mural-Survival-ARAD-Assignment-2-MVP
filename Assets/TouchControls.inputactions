@@ -1,0 +1,36 @@
+{
+    "version": 1,
+    "name": "TouchControls",
+    "maps": [
+        {
+            "name": "control",
+            "id": "ed1ab124-ec5c-4dfb-b9e5-109832f7da34",
+            "actions": [
+                {
+                    "name": "Touch",
+                    "type": "Value",
+                    "id": "5e887d38-f2ba-48bf-b7fc-60926bc1140f",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "c77f84d5-03bc-4ae9-9bda-e137218de894",
+                    "path": "<Pointer>/press",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Touch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
